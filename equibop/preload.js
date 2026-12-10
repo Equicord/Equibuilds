@@ -1,4 +1,4 @@
-// Equicord dcef919c20309cddc625d4575862dc924c1dbc45
+// Equicord 5061535299967ee80428691fdb18ce831bdd8573
 // Standalone: true
 // Platform: Universal
 // Updater Disabled: false
